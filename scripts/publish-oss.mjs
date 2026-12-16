@@ -4,7 +4,6 @@
  * - 强制将所有 .md 统一为 LF 换行符（兼容 Windows / macOS）
  * - 生成纯标准 ZIP（UTF-8 + Deflate + CRC32）
  * - 输出 dist/manifest.json（含 SHA256 校验值）与 dist/wefeather-skills-v<version>.zip
- * - 可通过 --sync-bundle 同步拷贝至微羽客户端离线兜底包
  */
 import crypto from 'node:crypto'
 import fs from 'node:fs'
@@ -26,7 +25,6 @@ function getArg(flag, fallback) {
 const pkg = JSON.parse(fs.readFileSync(path.join(repoRoot, 'package.json'), 'utf8'))
 const version = getArg('--version', pkg.version || '1.1.0')
 const baseUrl = getArg('--base-url', 'https://alcdn.wefeather.cn/mcp-skills').replace(/\/+$/, '')
-const syncBundleDest = getArg('--sync-bundle', '')
 
 const CRC32_TABLE = (() => {
   const table = new Uint32Array(256)
@@ -136,13 +134,6 @@ const manifest = {
   skills: skillNames,
 }
 fs.writeFileSync(path.join(distDir, 'manifest.json'), `${JSON.stringify(manifest, null, 2)}\n`, 'utf8')
-
-if (syncBundleDest) {
-  const resolvedDest = path.resolve(repoRoot, syncBundleDest)
-  fs.mkdirSync(path.dirname(resolvedDest), { recursive: true })
-  fs.writeFileSync(resolvedDest, zipBuf)
-  console.log(`Synced offline bundle -> ${resolvedDest}`)
-}
 
 console.log(`Built ${zipFileName} (${zipBuf.length} bytes, sha256=${sha256})`)
 console.log(`Skills (${skillNames.length}): ${skillNames.join(', ')}`)

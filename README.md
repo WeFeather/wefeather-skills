@@ -28,6 +28,6 @@ npx skills add WeFeather/wefeather-skills
 ## 打包 OSS 产物与校验清单
 ```bash
 npm run build:bundle
-# 或指定版本与同步客户端离线包路径：
-node scripts/publish-oss.mjs --version 1.1.0 --base-url https://alcdn.wefeather.cn/mcp-skills --sync-bundle ../we-feather-copilot/resources/wefeather-skills-bundle.zip
+# 或指定版本与 OSS 基址：
+node scripts/publish-oss.mjs --version 1.1.0 --base-url https://alcdn.wefeather.cn/mcp-skills
 ```
