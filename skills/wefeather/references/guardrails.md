@@ -13,7 +13,6 @@
 - `mp_check_draft_copyright` → 「原创版权校验」
 - `mp_list_own_history_articles` → 「获取本号历史已发文章」
 - `mp_save_article_draft` → 「保存图文草稿」
-- `mp_open_draft_in_editor` → 「在微羽原生编辑器打开草稿」
 - `mp_comment_published_article` → 「发后自动追加作者首评」
 - `mp_list_latest_comments` / `mp_list_comments` → 「读取文章留言」
 - `mp_reply_comment` / `mp_set_comment_elected` → 「回复/精选留言」

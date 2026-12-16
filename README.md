@@ -11,7 +11,7 @@
 | `wefeather` | 总路由与安全护栏 | 首步环境自检、多号防发错确认、高危发布/删评二次确认门禁 |
 | `wefeather-write` | 选题写稿 | 读本号历史文风、热点调研、历史文章防重、去 AI 味成稿 |
 | `wefeather-theme` | **自定义主题与样式生成** | 按品牌色/行业定制专属主题、抓取对标文章拆解视觉基因、严格按微信公众号 HTML/CSS 规范生成内联样式组件并可保存至个人收藏库 |
-| `wefeather-layout` | 排版与发前体检 | 8 套 Skill 参考主题 + 9 种微信安全语义块内联 HTML 配方、原子工具编排发前体检（图床转存/敏感词/历史标题查重）、存草稿与唤起微羽原生编辑器 |
+| `wefeather-layout` | 排版与发前体检 | 8 套 Skill 参考主题 + 9 种微信安全语义块内联 HTML 配方、原子工具编排发前体检（图床转存/敏感词/历史标题查重）与保存图文草稿 |
 | `wefeather-ops` | 留言互动运营 | 发后自动抢占首评、读者留言四象限分层、输出《处理建议表》经人工确认后批量精选/回复/清理 |
 | `wefeather-matrix` | 矩阵一稿多号分发 | 一稿多号差异化改写、标题冲突校验、强制输出《矩阵分发确认计划表》后再落草稿或提交隐私/错峰发布 |
 | `wefeather-analytics` | 变现导向复盘与测款 | 聚合多号阅读、粉丝、流量主 eCPM 与隐私发布测款数据，生成下周高变现测款选题池 |
@@ -30,5 +30,5 @@ npx skills add WeFeather/wefeather-skills
 ```bash
 npm run build:bundle
 # 或指定版本与 OSS 基址：
-node scripts/publish-oss.mjs --version 1.2.0 --base-url https://alcdn.wefeather.cn/mcp-skills
+node scripts/publish-oss.mjs --version 1.3.1 --base-url https://alcdn.wefeather.cn/mcp-skills
 ```
