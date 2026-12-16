@@ -1,6 +1,6 @@
 {
   "name": "@wefeather/skills",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "微羽助手官方微信公众号 AI 运营模块化 Skill 集合（零 Python/Go 运行时依赖 · 100% Tools-First · 兼容国内全系 Agent 与 Windows/macOS）",
   "type": "module",
   "license": "MIT",
@@ -9,6 +9,6 @@
     "url": "https://github.com/WeFeather/wefeather-skills.git"
   },
   "scripts": {
-    "build:bundle": "node scripts/publish-oss.mjs --version 1.1.0 --base-url https://alcdn.wefeather.cn/mcp-skills"
+    "build:bundle": "node scripts/publish-oss.mjs --version 1.2.0 --base-url https://alcdn.wefeather.cn/mcp-skills"
   }
 }
